@@ -1,6 +1,6 @@
 ---
 # defaults file for act
-act_ver: 0.2.98
+act_ver: 0.2.99
 act_mirror: https://github.com/nektos/act/releases/download
 act_parent_install_dir: /usr/local
 act_arch_map:
@@ -873,3 +873,25 @@ act_checksums:
     Windows_i386: sha256:8f24a6e7e6de4fc448060e7821db39723fd0205c3bb2382812ad7143f398c8b0
     # https://github.com/nektos/act/releases/download/v0.2.98/act_Windows_x86_64.zip
     Windows_x86_64: sha256:d0d868ee2b33bb710f4df82d69345ce3a10d2f9fc7bbee9522bf36a15779ada0
+  # https://github.com/nektos/act/releases/download/v0.2.99/checksums.txt
+  '0.2.99':
+    # https://github.com/nektos/act/releases/download/v0.2.99/act_Darwin_arm64.tar.gz
+    Darwin_arm64: sha256:53e650238211e6af86458c252e896dac30497eb16fecf08dd7fef4d9ce6eec5b
+    # https://github.com/nektos/act/releases/download/v0.2.99/act_Darwin_x86_64.tar.gz
+    Darwin_x86_64: sha256:67129cc527906cad2cbfe90fbae73d0fc9c077d481c8fea2da874c94e0500203
+    # https://github.com/nektos/act/releases/download/v0.2.99/act_Linux_arm64.tar.gz
+    Linux_arm64: sha256:e7544abd0d74a06fd63a158a45c0f935c54a3f8759bf4c615034b1eb66d3a950
+    # https://github.com/nektos/act/releases/download/v0.2.99/act_Linux_armv6.tar.gz
+    Linux_armv6: sha256:d0fb41a1cce8e2fd069a095bff7caf6ba72fdbce2f71a51a0bc60080768898cb
+    # https://github.com/nektos/act/releases/download/v0.2.99/act_Linux_armv7.tar.gz
+    Linux_armv7: sha256:ef748a8f89f47bc288c19b445b550f013c2654fece24920f3f96f831589b78c0
+    # https://github.com/nektos/act/releases/download/v0.2.99/act_Linux_i386.tar.gz
+    Linux_i386: sha256:446348607a7677a99134fbfb3db98f44e30bac42ea590bdccb1fe8a1f9433551
+    # https://github.com/nektos/act/releases/download/v0.2.99/act_Linux_x86_64.tar.gz
+    Linux_x86_64: sha256:244abf6b011257ae959be907d618a8243863991020190c9107e151b545e32cdd
+    # https://github.com/nektos/act/releases/download/v0.2.99/act_Windows_arm64.zip
+    Windows_arm64: sha256:61da54b51aa3bbb4597665d3b42b814ee3b7dce2b3c5462e261a8f62592d709c
+    # https://github.com/nektos/act/releases/download/v0.2.99/act_Windows_i386.zip
+    Windows_i386: sha256:c6eec4376b040fde85bc57740b2946e2cbefcac7e9cb8cf7e61c7a0aa34275f7
+    # https://github.com/nektos/act/releases/download/v0.2.99/act_Windows_x86_64.zip
+    Windows_x86_64: sha256:f65de87205f8a45bf73d8fc63819cab65f60195f1e815a4c472e944af723d6a6
